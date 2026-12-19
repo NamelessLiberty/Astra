@@ -1,0 +1,21 @@
+{
+  "name": "Astra",
+  "version": "0.1.0",
+  "description": "Self hosted email client",
+  "infisical": {
+    "env": "dev",
+    "path": "/astra",
+    "projectId": "386edf84-b9b2-4ca4-adfb-41dc7d8ad039"
+  },
+  "next": {
+    "enabled": true,
+    "port": 10003
+  },
+  "elysia": {
+    "enabled": true,
+    "port": 11003
+  },
+  "lib": {
+    "publish": false
+  }
+}

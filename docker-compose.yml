@@ -1,0 +1,12 @@
+services:
+  astra:
+    container_name: astra
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env.astra
+    ports:
+      - "10003:10003"
+      - "11003:11003"
+    restart: unless-stopped
