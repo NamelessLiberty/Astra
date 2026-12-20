@@ -1,1 +1,1 @@
-export type { App as AstraApp } from "../../Elysia/src/app";
+export type { App as AstraApp } from "../../Elysia/src/app"

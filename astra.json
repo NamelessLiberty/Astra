@@ -17,5 +17,9 @@
   },
   "lib": {
     "publish": false
-  }
+  },
+  "database": {
+    "enabled": true
+  },
+  "gradient": "linear-gradient(135deg, #FFC94D 0%, #FF8A1F 20%, #7A3A9C 38%, #3A2A8C 52%, #1B1654 76%, #07051F 100%)"
 }

@@ -6,6 +6,8 @@ services:
       dockerfile: Dockerfile
     env_file:
       - .env.astra
+    volumes:
+      - ./astra.json:/app/astra.json
     ports:
       - "10003:10003"
       - "11003:11003"
