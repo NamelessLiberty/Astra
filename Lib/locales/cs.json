@@ -1,0 +1,9 @@
+{
+  "astra": {
+    "settings": {
+      "title": "Nastavení Astra",
+      "description": "Upravte předvolby pro Astra.",
+      "empty": "Pro Astra zatím nejsou nastaveny žádné specifické volby."
+    }
+  }
+}

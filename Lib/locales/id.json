@@ -1,0 +1,9 @@
+{
+  "astra": {
+    "settings": {
+      "title": "Pengaturan Astra",
+      "description": "Konfigurasikan preferensi untuk Astra.",
+      "empty": "Belum ada pengaturan khusus Astra yang dikonfigurasi."
+    }
+  }
+}

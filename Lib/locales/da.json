@@ -1,0 +1,9 @@
+{
+  "astra": {
+    "settings": {
+      "title": "Indstillinger for Astra",
+      "description": "Konfigurer præferencer for Astra.",
+      "empty": "Ingen Astra-specifikke indstillinger konfigureret endnu."
+    }
+  }
+}

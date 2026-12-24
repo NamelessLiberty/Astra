@@ -1,0 +1,9 @@
+{
+  "astra": {
+    "settings": {
+      "title": "Podešavanja za Astra",
+      "description": "Konfigurišite podešavanja za Astra.",
+      "empty": "Još uvek nisu konfigurisana specifična podešavanja za Astra."
+    }
+  }
+}

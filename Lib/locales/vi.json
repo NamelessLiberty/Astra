@@ -1,0 +1,9 @@
+{
+  "astra": {
+    "settings": {
+      "title": "Cài đặt Astra",
+      "description": "Cấu hình tùy chọn cho Astra.",
+      "empty": "Chưa cấu hình cài đặt riêng cho Astra."
+    }
+  }
+}

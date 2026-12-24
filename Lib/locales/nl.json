@@ -1,0 +1,9 @@
+{
+  "astra": {
+    "settings": {
+      "title": "Astra-instellingen",
+      "description": "Configureer voorkeuren voor Astra.",
+      "empty": "Nog geen Astra-specifieke instellingen geconfigureerd."
+    }
+  }
+}

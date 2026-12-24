@@ -1,0 +1,9 @@
+{
+  "astra": {
+    "settings": {
+      "title": "Astra 設定",
+      "description": "設定 Astra 嘅偏好選項。",
+      "empty": "仲未設定 Astra 專用嘅設定。"
+    }
+  }
+}

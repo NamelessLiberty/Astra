@@ -1,0 +1,9 @@
+{
+  "astra": {
+    "settings": {
+      "title": "تنظیمات Astra",
+      "description": "تنظیم ترجیحات برای Astra.",
+      "empty": "هنوز تنظیمات اختصاصی برای Astra پیکربندی نشده است."
+    }
+  }
+}

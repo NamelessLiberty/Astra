@@ -3,16 +3,18 @@
 import * as React from "react"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, IconBell, IconSettings } from "@NamelessLiberty/hephaestus"
 import { AppNotificationsSettings, type AppSettingsTab } from "@NamelessLiberty/eleuthia-lib/react"
+import { useAstraI18n } from "./i18n"
 
 function AstraGeneralSettings() {
+  const { t } = useAstraI18n()
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Astra Settings</CardTitle>
-        <CardDescription>Configure preferences for Astra.</CardDescription>
+        <CardTitle>{t("settings.title")}</CardTitle>
+        <CardDescription>{t("settings.description")}</CardDescription>
       </CardHeader>
-      <CardContent className="text-sm text-muted-foreground">
-        No Astra-specific settings configured yet.
+      <CardContent>
+        <p className="text-muted-foreground">{t("settings.empty")}</p>
       </CardContent>
     </Card>
   )

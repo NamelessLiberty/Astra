@@ -1,0 +1,9 @@
+{
+  "astra": {
+    "settings": {
+      "title": "Astra の設定",
+      "description": "Astra の環境設定を構成します。",
+      "empty": "Astra 固有の設定はまだ構成されていません。"
+    }
+  }
+}

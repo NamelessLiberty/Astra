@@ -1,0 +1,9 @@
+{
+  "astra": {
+    "settings": {
+      "title": "Astra Ayarları",
+      "description": "Astra için tercihleri yapılandırın.",
+      "empty": "Henüz Astra uygulamasına özgü ayar yapılandırılmadı."
+    }
+  }
+}

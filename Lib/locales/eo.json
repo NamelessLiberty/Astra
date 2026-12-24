@@ -1,0 +1,9 @@
+{
+  "astra": {
+    "settings": {
+      "title": "Agordoj de Astra",
+      "description": "Agordu preferojn por Astra.",
+      "empty": "Neniuj specifaj agordoj por Astra ankoraŭ estas agorditaj."
+    }
+  }
+}

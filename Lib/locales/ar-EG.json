@@ -1,0 +1,9 @@
+{
+  "astra": {
+    "settings": {
+      "title": "إعدادات Astra",
+      "description": "اضبط تفضيلات Astra.",
+      "empty": "مفيش إعدادات خاصة بـ Astra مضبوطة لحد دلوقتي."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "astra": {
+    "settings": {
+      "title": "Nastavenia Astra",
+      "description": "Nakonfigurujte predvoľby pre Astra.",
+      "empty": "Zatiaľ nie sú nakonfigurované žiadne špecifické nastavenia pre Astra."
+    }
+  }
+}

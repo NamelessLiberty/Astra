@@ -1,0 +1,9 @@
+{
+  "astra": {
+    "settings": {
+      "title": "Astra Settings",
+      "description": "Configure preferences for Astra.",
+      "empty": "No Astra-specific settings configured yet."
+    }
+  }
+}

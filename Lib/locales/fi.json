@@ -1,0 +1,9 @@
+{
+  "astra": {
+    "settings": {
+      "title": "Sovelluksen Astra asetukset",
+      "description": "Määritä sovelluksen Astra asetukset.",
+      "empty": "Sovellukselle Astra ei ole vielä määritetty omia asetuksia."
+    }
+  }
+}
