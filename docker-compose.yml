@@ -7,8 +7,9 @@ services:
     env_file:
       - .env.astra
     volumes:
-      - ./astra.json:/app/astra.json
+      - ./astra.json:/app/astra.json:ro
     ports:
-      - "10003:10003"
-      - "11003:11003"
+      # Bound to loopback; use a reverse proxy on the host or shared network for external access.
+      - "127.0.0.1:10003:10003"
+      - "127.0.0.1:11003:11003"
     restart: unless-stopped
