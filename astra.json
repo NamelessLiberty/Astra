@@ -1,7 +1,10 @@
 {
+  "id": "astra",
   "name": "Astra",
+  "shortName": "str",
   "version": "0.1.0",
   "description": "Self hosted email client",
+  "gradient": "linear-gradient(135deg, #FFC94D 0%, #FF8A1F 20%, #7A3A9C 38%, #3A2A8C 52%, #1B1654 76%, #07051F 100%)",
   "infisical": {
     "env": "dev",
     "path": "/astra",
@@ -21,5 +24,22 @@
   "database": {
     "enabled": true
   },
-  "gradient": "linear-gradient(135deg, #FFC94D 0%, #FF8A1F 20%, #7A3A9C 38%, #3A2A8C 52%, #1B1654 76%, #07051F 100%)"
+  "rateLimit": {
+    "window": "1m",
+    "limit": 100
+  },
+  "ui": {
+    "defaultTheme": "amoled",
+    "defaultLocale": "en",
+    "hiddenSidebarRoutes": [
+      "/login",
+      "/register",
+      "/oauth"
+    ],
+    "manifest": {
+      "display": "standalone",
+      "themeColor": "#000000",
+      "backgroundColor": "#000000"
+    }
+  }
 }

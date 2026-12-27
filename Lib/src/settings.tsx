@@ -3,6 +3,7 @@
 import * as React from "react"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, IconBell, IconSettings } from "@NamelessLiberty/hephaestus"
 import { AppNotificationsSettings, type AppSettingsTab } from "@NamelessLiberty/eleuthia-lib/react"
+import { appMeta } from "./config"
 import { useAstraI18n } from "./i18n"
 
 function AstraGeneralSettings() {
@@ -21,7 +22,7 @@ function AstraGeneralSettings() {
 }
 
 function AstraNotificationsSettings() {
-  return <AppNotificationsSettings appId="astra" appName="Astra" />
+  return <AppNotificationsSettings appId={appMeta.id} appName={appMeta.name} />
 }
 
 export const settingsTabs: AppSettingsTab[] = [
