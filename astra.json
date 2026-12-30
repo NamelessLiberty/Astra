@@ -3,7 +3,7 @@
   "name": "Astra",
   "shortName": "str",
   "version": "0.1.0",
-  "description": "Self hosted email client",
+  "description": "Email Universe",
   "gradient": "linear-gradient(135deg, #FFC94D 0%, #FF8A1F 20%, #7A3A9C 38%, #3A2A8C 52%, #1B1654 76%, #07051F 100%)",
   "infisical": {
     "env": "dev",
