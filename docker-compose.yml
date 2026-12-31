@@ -1,6 +1,6 @@
 services:
   astra:
-    container_name: astra
+    container_name: ${COMPOSE_CONTAINER_PREFIX:-}astra
     build:
       context: .
       dockerfile: Dockerfile
